@@ -1,0 +1,7 @@
+/* minimal reset styles for React app (we rely mostly on css/styles.css already present) */
+:root{--max-width:1100px}
+body{margin:0}
+.app-root{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+
+/* smaller helper just to scope a few changes if needed */

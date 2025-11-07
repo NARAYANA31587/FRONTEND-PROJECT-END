@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FEDF-PS05 — Inspire Indian Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FEDF-PS05 — Inspire Indian Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="description" content="Explore Indian culture, heritage, historical places and virtual tours — FEDF-PS05"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">FEDF-PS05</a>
+        <nav class="nav">
+          <button class="nav-toggle" aria-label="open menu">☰</button>
+          <ul class="nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#roles">Roles</a></li>
+            <li><a href="#tour">Virtual Tour</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <h1>Inspire awareness of Indian culture, heritage, and monuments</h1>
+            <p class="lead">Interactive learning, guided virtual tours, and curated content to help users learn and explore India's rich heritage.</p>
+            <div class="hero-cta">
+              <a class="btn primary" href="#tour" id="startTour">Start Virtual Tour</a>
+              <a class="btn outline" href="#roles">Explore Roles</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>Project overview</h2>
+        <p>Create a web app that teaches users about Indian culture, historical sites, and famous monuments. The app includes interactive features, virtual tours, and detailed information to help users learn and explore Indian heritage.</p>
+
+        <ul class="bullets">
+          <li><strong>Admin:</strong> Manage content and user interactions and ensure accuracy of information.</li>
+          <li><strong>Cultural Enthusiast:</strong> Explore content, participate in virtual tours, and engage in cultural discussions.</li>
+          <li><strong>Content Creator:</strong> Develop and update educational content, create interactive features, and manage virtual tours.</li>
+          <li><strong>Tour Guide:</strong> Provide insights and detailed information during virtual tours, and answer user queries.</li>
+        </ul>
+      </section>
+
+      <section id="roles" class="container roles">
+        <h2>Roles</h2>
+        <div class="grid roles-grid">
+          <article class="card">
+            <h3>Admin</h3>
+            <p>Manage content, moderate contributions, and verify accuracy.</p>
+          </article>
+          <article class="card">
+            <h3>Cultural Enthusiast</h3>
+            <p>Explore content and participate in virtual tours and cultural discussions.</p>
+          </article>
+          <article class="card">
+            <h3>Content Creator</h3>
+            <p>Create interactive educational content and manage virtual tours.</p>
+          </article>
+          <article class="card">
+            <h3>Tour Guide</h3>
+            <p>Lead virtual tours and provide detailed insights about monuments.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tour" class="tour">
+        <div class="container">
+          <h2>Virtual Tour — Featured Monuments</h2>
+          <p class="muted">Click any monument card to open the immersive virtual tour slider.</p>
+
+          <div class="grid tour-grid">
+            <div class="tour-card" data-index="0">
+              <img src="https://images.unsplash.com/photo-1549893076-6e1a7d6f4f53?w=1200&q=80&auto=format&fit=crop" alt="Taj Mahal">
+              <h4>Taj Mahal</h4>
+              <p>Agra — A symbol of love and Mughal architecture.</p>
+            </div>
+            <div class="tour-card" data-index="1">
+              <img src="https://images.unsplash.com/photo-1585567124006-0f2f0b3f1d4b?w=1200&q=80&auto=format&fit=crop" alt="Red Fort">
+              <h4>Red Fort</h4>
+              <p>Delhi — Historic fort and UNESCO World Heritage site.</p>
+            </div>
+            <div class="tour-card" data-index="2">
+              <img src="https://images.unsplash.com/photo-1586168033254-89d53d34ae53?w=1200&q=80&auto=format&fit=crop" alt="Qutub Minar">
+              <h4>Qutub Minar</h4>
+              <p>Delhi — Tower of victory and intricate stonework.</p>
+            </div>
+            <div class="tour-card" data-index="3">
+              <img src="https://images.unsplash.com/photo-1561037404-61f1ecaf1e7b?w=1200&q=80&auto=format&fit=crop" alt="Hawa Mahal">
+              <h4>Hawa Mahal</h4>
+              <p>Jaipur — The Palace of Winds with its many windows.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact & Feedback</h2>
+        <p>Want to contribute content or suggestions? Send a message — this form is non-functional in the static demo.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks — this is a demo.');">
+          <input placeholder="Your name" aria-label="Your name" required>
+          <input type="email" placeholder="Email" aria-label="Email" required>
+          <textarea placeholder="Message" rows="4" required></textarea>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© FEDF-PS05 — Inspire Indian Heritage • Built with ❤️ for learning and exploration</p>
+        <p class="muted small">Role examples: Admin, Cultural Enthusiast, Content Creator, Tour Guide</p>
+      </div>
+    </footer>
+
+    <!-- Modal slider -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Virtual tour viewer">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div class="slider">
+          <button class="slide-prev" aria-label="Previous">◀</button>
+          <div class="slide-frame">
+            <img id="slideImage" src="" alt="">
+            <div id="slideCaption" class="slide-caption"></div>
+          </div>
+          <button class="slide-next" aria-label="Next">▶</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
